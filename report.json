@@ -1,0 +1,6 @@
+[
+    {"region": "North", "revenue": 1706},
+    {"region": "South", "revenue": 820},
+    {"region": "East", "revenue": 596},
+    {"region": "West", "revenue": 312}
+]
